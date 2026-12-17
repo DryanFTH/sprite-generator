@@ -1,0 +1,71 @@
+{
+    "name": "sprite-generator",
+    "version": "1.0.0",
+    "description": "Browser-only sprite sheet generator. Combine multiple images into one sheet and download a sprites.json atlas. All processing stays in your browser; no file is uploaded.",
+    "keywords": [
+        "sprite sheet",
+        "sprite generator",
+        "sprite atlas",
+        "sprites.json",
+        "game assets",
+        "pixel art",
+        "GIF",
+        "PNG",
+        "JPG",
+        "WebP",
+        "browser",
+        "client-side"
+    ],
+    "license": "MIT",
+    "author": "DryanFTH",
+    "homepage": "https://github.com/DryanFTH/sprite-generator",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/DryanFTH/sprite-generator.git"
+    },
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "tsc -b && vite build",
+        "lint": "oxlint",
+        "preview": "vite preview",
+        "test": "vitest",
+        "format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,mdx}\" --cache",
+        "format:write": "prettier --write \"**/*.{ts,tsx,js,jsx,mdx}\" --cache"
+    },
+    "dependencies": {
+        "@fontsource/press-start-2p": "^5.3.1",
+        "@radix-ui/react-checkbox": "^1.4.4",
+        "@radix-ui/react-progress": "^1.2.4",
+        "@radix-ui/react-select": "^2.4.4",
+        "@radix-ui/react-slider": "^1.6.4",
+        "@radix-ui/react-slot": "^1.5.3",
+        "@tailwindcss/vite": "^4.3.5",
+        "class-variance-authority": "^0.7.1",
+        "cn": "^0.5.2",
+        "gifenc": "^1.0.3",
+        "i18next": "^27.2.13",
+        "i18next-browser-languagedetector": "^8.3.1",
+        "lucide-react": "^1.92.0",
+        "radix-ui": "^1.8.4",
+        "react": "^19.3.1",
+        "react-dom": "^19.3.1",
+        "react-i18next": "^18.0.3",
+        "tailwindcss": "^4.3.5"
+    },
+    "devDependencies": {
+        "@trivago/prettier-plugin-sort-imports": "^7.0.0",
+        "@types/node": "^26.6.12",
+        "@types/react": "^19.3.3",
+        "@types/react-dom": "^19.3.0",
+        "@vitejs/plugin-react": "^6.3.1",
+        "oxlint": "^1.97.0",
+        "prettier": "^3.10.3",
+        "rollup-plugin-visualizer": "^7.3.0",
+        "shadcn": "^4.24.1",
+        "tw-animate-css": "^1.5.0",
+        "typescript": "~7.0.2",
+        "vite": "^8.4.3",
+        "vitest": "^5.1.2"
+    }
+}
